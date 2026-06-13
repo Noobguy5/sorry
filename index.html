@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Under the Same Sky</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-dot"></div>
+
+    <div class="scroll-progress"></div>
+
+    <button class="audio-toggle" aria-label="Toggle background music">
+        <svg class="volume-icon" viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M3 9v6h4l5 5V4L7 9H3zm13.5 3c0-1.77-1.02-3.29-2.5-4.03v8.05c1.48-.73 2.5-2.25 2.5-4.02zM14 3.23v2.06c2.89.86 5 3.54 5 6.71s-2.11 5.85-5 6.71v2.06c4.01-.91 7-4.49 7-8.77s-2.99-7.86-7-8.77z"/>
+        </svg>
+        <span class="audio-text">Play Music</span>
+    </button>
+    <audio id="bg-music" src="https://assets.mixkit.co/active_storage/sfx/2568/2568-84.wav" loop></audio>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="loader-constellation"></div>
+            <p class="loader-text">Gathering the stars...</p>
+        </div>
+    </div>
+
+    <canvas id="sky-canvas"></canvas>
+
+    <main>
+        
+        <section id="hero" class="fade-in-section">
+            <div class="container hero-container">
+                <h1 class="hero-title">If you'll give me a few minutes...</h1>
+                <p class="hero-subtitle">This isn't to pressure you. It's simply something I wanted to say.</p>
+                <button class="glow-btn" onclick="scrollToSection('#section1')">Look at the stars ✨</button>
+            </div>
+        </section>
+
+        <section id="section1" class="fade-in-section">
+            <div class="container">
+                <div class="glass-card">
+                    <h2 class="section-title">I'm Sorry.</h2>
+                    <p class="body-text">
+                        Hey, I know Ive hurted you. I realise my mistake I shouldnt have said all of that. Im really really sorry. Ik this isnt sufficient but please understand that im sorry. Hopefully this helps to alleviate the pain.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section2" class="fade-in-section">
+            <div class="moon-container">
+                <div class="moon"></div>
+            </div>
+            <div class="container">
+                <div class="glass-card">
+                    <h2 class="section-title">You deserved better.</h2>
+                    <p class="body-text">
+                        I shouldnt have used this rude tone. I should have tried to explain it calmly. Ik you try your best. You didnt deserve it im really sorry i promise it wont happen again. Please forgive me
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="section3" class="fade-in-section">
+            <div class="container">
+                <h2 class="section-title centered">The Little Things I'll Always Appreciate.</h2>
+                <p class="section-subtitle centered">Interact with the stars to reveal memories.</p>
+                
+                <div class="constellation-wrapper">
+                    <div class="star-node" style="top: 20%; left: 15%;" data-memory="Memory 1: The late-night conversations where time felt completely frozen.">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <div class="star-node" style="top: 45%; left: 35%;" data-memory="Memory 2: Your unique laugh that always managed to instantly clear my worst days.">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <div class="star-node" style="top: 15%; left: 60%;" data-memory="Memory 3: The quiet moments of complete comfort where nothing needed to be said.">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <div class="star-node" style="top: 65%; left: 80%;" data-memory="Memory 4: Your unmatched kindness and the grace you extended even when it was difficult.">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    <div class="star-node" style="top: 30%; left: 90%;" data-memory="Memory 5: Every small inside joke that only the two of us would ever understand.">
+                        <div class="pulse-ring"></div>
+                    </div>
+                    
+                    <svg class="constellation-svg"></svg>
+
+                    <div class="memory-display-box">
+                        <p id="memory-text">Tap or hover over a star in the constellation...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section4" class="fade-in-section">
+            <div class="container">
+                <div class="glass-card">
+                    <h2 class="section-title">I Can't Change the Past...</h2>
+                    <p class="body-text">
+                        What happened happened but i promise it wont be repeated i wont talk to you in this manner in future. Please forgie me I love you really much and didnt mean to hurt you. Im sorry                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="final" class="fade-in-section">
+            <div class="container final-container">
+                <blockquote class="final-quote">
+                    "No matter where life takes us, we'll always be under the same sky."
+                </blockquote>
+                <p class="closing-text">Im sorry, thank you for being with me, Yours Piyush.</p>
+                
+                <div class="heart-container">
+                    <svg class="glowing-heart" viewBox="0 0 32 32">
+                        <path d="M16 28.5s-12-7.2-12-15.3c0-4.4 3.6-8 8-8 2.8 0 5.3 1.5 6.7 3.8 1.4-2.3 3.9-3.8 6.7-3.8 4.4 0 8 3.6 8 8 0 8.1-12 15.3-12 15.3z"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
